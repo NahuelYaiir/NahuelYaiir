@@ -5,8 +5,8 @@ Desarrollo aplicaciones para resolver problemas concretos: organizar salidas, ge
 | Proyecto | Qué resuelve | Qué podés ver |
 | --- | --- | --- |
 | [WAYOUT](#wayout) | Descubrir eventos y encontrar estacionamiento comercial. | App pública y captura |
-| [Sion](#sion) | Organizar inscripciones, asistencia y calificaciones. | Código público |
-| [FamilyTrip](#familytrip) | Planificar un viaje por días con un mapa interactivo. | Caso técnico |
+| [Sion](#sion) | Organizar inscripciones, asistencia y calificaciones. | Captura y código público |
+| [FamilyTrip](#familytrip) | Planificar un viaje por días con un mapa interactivo. | Captura y caso técnico |
 | [Operations Management System](#operations-management-system) | Centralizar ruteos, vacaciones y procesos administrativos. | Resumen funcional |
 
 ## WAYOUT
@@ -33,6 +33,10 @@ Plataforma web de gestión académica. Permite organizar materias, inscribir alu
 
 [Ver el código público de Sion](https://github.com/NahuelYaiir/Sion-educational-platform)
 
+![Tablero docente de Sion con materias, inscripciones y asistencia de ejemplo](assets/sion-docente.png)
+
+*Demostración: materias, estudiantes y registros ficticios.*
+
 ## FamilyTrip
 
 Planificador de viajes con itinerario por día, mapa interactivo, búsqueda de lugares y organización de gastos. Permite mover actividades entre días sin perder el resto del itinerario.
@@ -40,6 +44,10 @@ Planificador de viajes con itinerario por día, mapa interactivo, búsqueda de l
 **Tecnologías:** React, TypeScript, Google Maps y Places API, Cloudflare D1 y Drizzle ORM.
 
 **Decisión técnica:** mantener una copia local del itinerario y una cola de cambios para sincronizar cuando vuelve la conexión. La app y los datos del viaje son privados.
+
+![Itinerario de FamilyTrip con selector de día, actividades y estados de visita ficticios](assets/familytrip-itinerario.png)
+
+*Demostración: fechas, actividades y presupuestos ficticios, sin direcciones privadas.*
 
 ## Operations Management System
 
